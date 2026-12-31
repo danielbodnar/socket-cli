@@ -4040,7 +4040,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/dc2250a5-9f80-4921-b1e1-356b2ecf9d80/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
 
   pump@3.0.4:
@@ -4187,7 +4187,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.8.4:
-    resolution: {integrity: sha512-VsC6n6vz1ihYYyZZwX7YZSF5l5x36ca17OC+a69h94YqB7X6XLwf+5MOgynYir2SLFUbl8gIYvBo8K8RoNQ6bQ==}
+    resolution: {integrity: sha512-2izliNaLoHrLDWLPwF7PAo2FnJQ5Dsw06JvZ3G2NWTt07RgO+FSB3J7msCfyk+YMA45L7mfq8AXf/a/CBMw9WQ==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.4/591bd799-8b5c-4349-8921-859195efcc13/8a0f80ee-ed5a-4674-a364-52586936caf0/shell-quote-1.8.4.tgz}
     engines: {node: '>= 0.4'}
 
   siginfo@2.0.0:
@@ -4366,7 +4366,7 @@ packages:
     resolution: {integrity: sha512-U6QpVRyCGHva435KoNWy9PRoi2IFYCgtEhq9nmrPPpbRacPs9IH4aJ3gbrFC8dPcXvdSZ4XXfXT5Fshbp2MtlQ==}
 
   tar@7.5.13:
-    resolution: {integrity: sha512-tOG/7GyXpFevhXVh8jOPJrmtRpOTsYqUIkVdVooZYJS/z8WhfQUX8RJILmeuJNinGAMSu1veBr4asSHFt5/hng==}
+    resolution: {integrity: sha512-d6oA3b+iEjopJnmtHMpFXh1uCZiQSLJJ484GHJWKoyG2jBhU7gnxwxTaDw/aJM2LPTZiTHBmnNRU3KlBtH7i0Q==, tarball: https://patch.socket.dev/patch/npm/tar/7.5.13/ca3389c2-c8b6-4a20-8ec2-fe89c03ad8d7/821bf393-4b7d-47a9-83da-619dc31e2499/tar-7.5.13.tgz}
     engines: {node: '>=18'}
 
   taze@19.11.0:
@@ -4398,7 +4398,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   tinypool@2.1.0:
-    resolution: {integrity: sha512-Pugqs6M0m7Lv1I7FtxN4aoyToKg1C4tu+/381vH35y8oENM/Ai7f7C4StcoK4/+BSw9ebcS8jRiVrORFKCALLw==}
+    resolution: {integrity: sha512-QtPUHus8g8TPSOxIIayfB8hrJIq3bJUwsKJo8OFXKDSXSVFz00q7kmQTypszlFxjg852fhdQB0jD9dsLEIbRtQ==, tarball: https://patch.socket.dev/patch/npm/tinypool/2.1.0/c7191038-56f2-40cd-a210-b4338f1a46f1/4cb22b5b-8d63-4ee7-9501-40f629141e56/tinypool-2.1.0.tgz}
     engines: {node: ^20.0.0 || >=22.0.0}
 
   tinyrainbow@3.1.0:

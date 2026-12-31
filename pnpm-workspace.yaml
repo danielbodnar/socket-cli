@@ -391,3 +391,4 @@ trustPolicyExclude:
   - 'ast-v8-to-istanbul@1.0.2'
   - undici@6.21.3
   - 'compromise@14.15.0'
+trustLockfile: true
